@@ -1,0 +1,64 @@
+[2025-10-24T23:54:08.560+0000] {processor.py:186} INFO - Started process (PID=92) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:54:08.563+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py for tasks to queue
+[2025-10-24T23:54:08.569+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:08.568+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:54:08.584+0000] {processor.py:925} INFO - DAG(s) 'example_workday_timetable' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:54:08.803+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:08.802+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_workday_timetable
+[2025-10-24T23:54:08.826+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:08.825+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:example_workday_timetable
+[2025-10-24T23:54:08.853+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:08.850+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_workday_timetable
+[2025-10-24T23:54:08.879+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:08.878+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_workday_timetable
+[2025-10-24T23:54:08.908+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:08.907+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_workday_timetable
+[2025-10-24T23:54:08.934+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:08.932+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_workday_timetable
+[2025-10-24T23:54:08.962+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:08.961+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_workday_timetable
+[2025-10-24T23:54:08.966+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:08.966+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T23:54:09.021+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:09.020+0000] {dag.py:3262} INFO - Creating ORM DAG for example_workday_timetable
+[2025-10-24T23:54:09.257+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:09.257+0000] {dag.py:4180} INFO - Setting next_dagrun for example_workday_timetable to 2021-01-04 00:00:00+00:00, run_after=2021-01-05 00:00:00+00:00
+[2025-10-24T23:54:09.294+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py took 0.744 seconds
+[2025-10-24T23:54:40.361+0000] {processor.py:186} INFO - Started process (PID=154) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:54:40.363+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py for tasks to queue
+[2025-10-24T23:54:40.368+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:40.367+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:54:40.378+0000] {processor.py:925} INFO - DAG(s) 'example_workday_timetable' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:54:40.415+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:40.415+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T23:54:40.501+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:54:40.501+0000] {dag.py:4180} INFO - Setting next_dagrun for example_workday_timetable to 2021-01-04 00:00:00+00:00, run_after=2021-01-05 00:00:00+00:00
+[2025-10-24T23:54:40.532+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py took 0.182 seconds
+[2025-10-24T23:55:11.000+0000] {processor.py:186} INFO - Started process (PID=217) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:55:11.002+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py for tasks to queue
+[2025-10-24T23:55:11.008+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:55:11.007+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:55:11.017+0000] {processor.py:925} INFO - DAG(s) 'example_workday_timetable' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:55:11.057+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:55:11.056+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T23:55:11.173+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:55:11.173+0000] {dag.py:4180} INFO - Setting next_dagrun for example_workday_timetable to 2021-01-04 00:00:00+00:00, run_after=2021-01-05 00:00:00+00:00
+[2025-10-24T23:55:11.209+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py took 0.219 seconds
+[2025-10-24T23:55:41.516+0000] {processor.py:186} INFO - Started process (PID=279) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:55:41.518+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py for tasks to queue
+[2025-10-24T23:55:41.522+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:55:41.522+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:55:41.531+0000] {processor.py:925} INFO - DAG(s) 'example_workday_timetable' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:55:41.565+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:55:41.565+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T23:55:41.651+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:55:41.650+0000] {dag.py:4180} INFO - Setting next_dagrun for example_workday_timetable to 2021-01-04 00:00:00+00:00, run_after=2021-01-05 00:00:00+00:00
+[2025-10-24T23:55:41.685+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py took 0.178 seconds
+[2025-10-24T23:56:11.801+0000] {processor.py:186} INFO - Started process (PID=341) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:56:11.803+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py for tasks to queue
+[2025-10-24T23:56:11.808+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:56:11.808+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:56:11.816+0000] {processor.py:925} INFO - DAG(s) 'example_workday_timetable' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:56:11.852+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:56:11.852+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T23:56:11.939+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:56:11.939+0000] {dag.py:4180} INFO - Setting next_dagrun for example_workday_timetable to 2021-01-04 00:00:00+00:00, run_after=2021-01-05 00:00:00+00:00
+[2025-10-24T23:56:11.977+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py took 0.186 seconds
+[2025-10-24T23:58:55.998+0000] {processor.py:186} INFO - Started process (PID=92) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:58:56.000+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py for tasks to queue
+[2025-10-24T23:58:56.004+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:58:56.003+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:58:56.015+0000] {processor.py:925} INFO - DAG(s) 'example_workday_timetable' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:58:56.071+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:58:56.070+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T23:58:56.202+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:58:56.202+0000] {dag.py:4180} INFO - Setting next_dagrun for example_workday_timetable to 2021-01-04 00:00:00+00:00, run_after=2021-01-05 00:00:00+00:00
+[2025-10-24T23:58:56.247+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py took 0.264 seconds
+[2025-10-24T23:59:26.540+0000] {processor.py:186} INFO - Started process (PID=154) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:59:26.542+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py for tasks to queue
+[2025-10-24T23:59:26.547+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:59:26.547+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:59:26.556+0000] {processor.py:925} INFO - DAG(s) 'example_workday_timetable' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:59:26.589+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:59:26.589+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T23:59:26.682+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:59:26.682+0000] {dag.py:4180} INFO - Setting next_dagrun for example_workday_timetable to 2021-01-04 00:00:00+00:00, run_after=2021-01-05 00:00:00+00:00
+[2025-10-24T23:59:26.713+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py took 0.181 seconds
+[2025-10-24T23:59:57.275+0000] {processor.py:186} INFO - Started process (PID=216) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:59:57.278+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py for tasks to queue
+[2025-10-24T23:59:57.282+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:59:57.282+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:59:57.296+0000] {processor.py:925} INFO - DAG(s) 'example_workday_timetable' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py
+[2025-10-24T23:59:57.339+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:59:57.338+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T23:59:57.426+0000] {logging_mixin.py:190} INFO - [2025-10-24T23:59:57.426+0000] {dag.py:4180} INFO - Setting next_dagrun for example_workday_timetable to 2021-01-04 00:00:00+00:00, run_after=2021-01-05 00:00:00+00:00
+[2025-10-24T23:59:57.460+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_workday_timetable.py took 0.201 seconds
